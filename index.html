@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titeln till filken -->
+    <title>Start</title>
+    <!-- Länkar till favicon, CSS-fil och google font (quiz.html har inte fonten) -->
+    <link rel="icon" href="calculator.png">
+    <link rel="stylesheet" href="styling.css">
+    <link href='https://fonts.googleapis.com/css?family=Irish Grover' rel='stylesheet'>
+</head>
+
+<body>
+    <!-- Diven som innehåller allting -->
+    <div id="main">
+        <!-- Titeln som finns på alla flikar (förutom quiz.html). Är en länk så att man kan komma till starten -->
+        <a id="infotitle" href="index.html">Matte test</a>
+        <!-- Kort beskrivning -->
+        <p>På Matte test så kan man testa sina matte kunskaper och se hur mattematisk ens hjärna är</p>
+        <!-- Div som innehåller allt annat -->
+        <div id="headcontainer">
+            <!-- Div som innehåller formuläret där man väljer svårhetsgrad -->
+            <div class="subcontainer">
+                <h4>Matte nivå</h5>
+                <div>
+                    <!-- Knappen som visar formuläret -->
+                    <button onclick="choose_difficulty()" id="showdifficulties">Nivå</button>
+                    <form>
+                        <!-- Formuläret med alla valen -->
+                        <div id="difficulties" class="difficultydiv">
+                            <div class="difficultyoptions">
+                                <input type="radio" id="year 1" name="choice" value="1">    
+                                <label for="year 1">Åk 1</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 2" name="choice" value="2">
+                                <label for="year 2">Åk 2</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 3" name="choice" value="3">
+                                <label for="year 3">Åk 3</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 4" name="choice" value="4">
+                                <label for="year 4">Åk 4</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 5" name="choice" value="5">
+                                <label for="year 5">Åk 5</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 6" name="choice" value="6">
+                                <label for="year 6">Åk 6</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 7" name="choice" value="7">
+                                <label for="year 7">Åk 7</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 8" name="choice" value="8">
+                                <label for="year 8">Åk 8</label>
+                            </div>
+                            <div class="difficulty_options">
+                                <input type="radio" id="year 9" name="choice" value="9">
+                                <label for="year 9">Åk 9</label>
+                            </div>
+                        </div>
+                        <!-- Knappen som sparar/skickar den valda svårhetsgraden -->
+                        <input type="button" value="Starta" id="send" onclick="save_difficulty()">
+                    </form>
+                </div>
+            </div>
+            <!-- Diven som innehåller de senaste test resultaten -->
+            <div class="subcontainer">
+                <h4>Senaste resultat</h4>
+                <p id="previous_result">Inget senaste resultat</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Div som innehåller länkar som visar yttligare information gällande webbplatsen, ägaren osv. -->
+    <div id="rights">
+        <a href="mattetest.co.inc.html" class="sitelinks">Mattetest.co.inc</a>
+        <a href="termsandconditions.html" class="sitelinks">Vilkor</a>
+        <a href="yourprivatelife.html" class="sitelinks">Ditt privata liv</a>
+        <a href="contact.html" class="sitelinks">Kontakt</a>
+        <a href="socialmedia.html" class="sitelinks">Sociala medier</a>
+    </div>
+
+    <!-- Länk till js-fil -->
+    <script src="quizcode.js"></script>
+</body>
+
+</html>

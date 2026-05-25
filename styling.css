@@ -1,0 +1,378 @@
+/* Generell stylling */
+/* Styling som finns på flera olika sidor */
+
+/* Styling på bodyn som ska finnas på alla sidor */
+body{
+    margin:0px;
+    text-align:center;
+    background-image:linear-gradient(to top, #ffffff,#5353f8);
+    min-height:100vh;
+}
+
+
+/* Styling på den div som finns i botten av varje sida */
+#rights{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    height:60px;
+    width:100%;
+    margin:100px 0px 0px 0px;
+    padding:20px;
+    box-sizing:border-box;
+    background-color:lightgray;
+    position:fixed;
+    bottom:0;
+    left:0;
+}
+
+
+/* Styling på de länkar som finns på botten av varje sida och leder än till yttligare information gällande webbplatsen */
+.sitelinks{
+    color:black;
+    text-decoration:none;
+    margin:4px 0px 4px 0px;
+}
+
+
+/* Styling på den titel som finns på alla de sidor som har yttligare information */
+#infotitle{
+    font-size:5rem;
+    color:black;
+    text-decoration:none;
+    font-family:"Irish Grover";
+}
+
+
+/* Styling på den text som finns på de flesta sidor som har yttligare information */
+#infotext{
+    width:70%;
+}
+
+
+/* Styling som finns på en del av de specefika sidorna som innehåller yttligare information */
+#extrabody{
+    display:flex;
+    flex-flow:column wrap;
+    align-items:center;
+}
+
+
+/* Media queries */
+/* Ser till att sakerna på hemsidorna får bättre anpassning för smalare skärmar */
+/* Media querie på diven som innehåller knapparna som gör att man kan gå mellan frågorna på quizet */
+/* Finns så att knapparna inte skulle gömmas bakom rights diven. Alltså det som finns på botten av hemsidan */
+@media screen and (max-width: 480px){
+    #quizflow{
+        margin-bottom:100px;
+    }
+}
+
+/* Media querie på diven på botten av alla hemsidor som innehåller länkar till yttligare information */
+/* Gör den högre så att när elementen inuti åker neråt så syns de fortfarande annars hamnar de utanför förnstret */
+@media screen and (max-width: 430px){
+    #rights{
+        height:80px;
+    }
+
+}
+
+/* Media querie på titeln (Matte test) som finns på de flesta sidorna */
+/* Finns så att den blir mindre och får plats samt undervika att titeln hamnar på två rader (mycket av sidan blir då titeln och allt flyttas ner) */
+@media screen and (max-width: 370px){
+    #infotitle{
+        font-size:2.5rem;
+    }
+}
+
+/* Media querie på diven på botten av alla hemsidor som innehåler länkar till yttligare information (samma som förr förra) */
+/* Gör samma sak med samma anledning som den förr förra. Ser till att länkarna i kan synas och hamnar ej utanför fönstret */
+@media screen and (max-width: 280px){
+    #rights{
+        height:100px;
+    }
+}
+
+
+
+/* Index styling */
+/* Styling som finns enbart på index.html altså starten */
+
+/* Stylar en huvud div som innehåller näst intill all information */
+#main{
+    display:flex;
+    flex-flow:column wrap;
+    align-items:center;
+}
+
+
+/* Huvud kontainer som sedan innehåller all huvudsaklig information */
+#headcontainer{
+    display:flex;
+    justify-content:space-evenly;
+    flex-flow:row wrap;
+    width:45%;
+    max-height:7.5rem;
+}
+
+
+/* De divar som finns i huvud diven och delar upp informationen */
+.subcontainer{
+    display:flex;
+    flex-flow:column wrap;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+/* Styling på den div som innehåller alla valen om vilken svårhetsgrad man vill ha */
+.difficultydiv{
+    display:none;
+    position:absolute;
+    background-image:linear-gradient(to bottom, rgb(234, 233, 233), rgb(174, 174, 174));
+    float:right;
+}
+
+
+/* Classen som läggs till formuläret som innehåller alla alternativ om svårhetsgrad 
+Läggs till med hjälp av knapp kommando och JS*/
+.show{
+    display:block;
+}
+
+
+
+/* Stylingen på varje individuellt svårhetsgrad alternativ */
+.difficultyoptions{
+    transition: background-color 0.5s;
+    padding:2px;
+}
+
+
+/* Ändrar backgrunds färgen om man håller över något av svårhetsgrad alternativen */
+.difficultyoptions:hover{
+    background-color: rgb(165, 165, 165);
+}
+
+
+/* Styling på den knapp som skickar/sparar den svårhetsgraden man vill ha */
+#send{
+    margin-top:1rem;
+    background-color:#5353f8;
+    color:white;
+}
+
+
+/* Styling på den text som visar sitt senaste resultat */
+#previousresult{
+    font-size:1.5rem;
+    margin:0px;
+}
+
+
+
+
+
+
+/* Quiz styling */
+/* Styling som sker på quiz.html altså där man gör själva testet */
+
+/* Styling på diven som visar vilken fråga man är på och en progress bar över hur långt man kommit */
+#testprogress{
+    display:flex;
+    justify-content:center;
+    width:50%;
+}
+
+
+/* Styling på progress baren som visar hur långt man har kommit */
+#progress{
+    background-color:white;
+    width:100%;
+    height:20px;
+    border-radius:50px;
+    border:solid black 1px;
+    overflow:hidden;
+}
+
+
+/* Styling på den titel som visar vilken fråga man är på */
+#whichquestion{
+    display:inline;
+    position:absolute;
+    margin:0px;
+    font-size:1rem;
+}
+
+
+/* Styling på diven som innehåller "extra funktioner". Det är alltså timern och knapparna för att start om samt avsluta testet */
+#extrafunctions{
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:space-between;
+    width:35%;
+}
+
+
+/* Styling på timern som anger hur mycket tid man har att göra provet */
+#timer{
+    margin:10px 0px 10px 0px;
+    background-color:rgb(255, 175, 175);
+    padding:3px;
+    border:solid rgb(46, 46, 46) 2px;
+    border-radius:2px;
+}
+
+
+/* Styling på knappen där man kan starta om testet */
+#restart{
+    margin:10px 0px 10px 0px;
+    background-color:rgb(247, 103, 103);
+    color:white;
+    transform:scale(1.2);
+}
+
+
+/* Styling på den knappen som gör att man lämnar till starten */
+#quit{
+    background-color:rgb(255, 74, 74);
+    color:white;
+    transform:scale(1.2);
+    margin:10px 0px 10px 0px;
+}
+
+
+/* Styling på frågan som användaren ska svara på */
+#question{
+    width:60%;
+    font-size:1.2rem
+}
+
+
+/* Styling på diven som innehåller det viktigaste om quiz sidan */
+#mainquizcontent{
+    display:flex;
+    flex-flow:column wrap;
+    align-items:center;
+}
+
+
+/* Styling på den div som innehåller knapparna där man kan välja vilket svar man vill ha */
+#optiondiv{
+    display:flex;
+    flex-flow:column wrap;
+    align-items:center;
+    width:50%;
+}
+
+
+/* Styling på de olika alternativen man kan göra under testet */
+.options{
+    background-color:rgb(238, 226, 201);
+    margin:3px;
+    font-size:24px;
+    border-radius:5px;
+    transition:background-color 0.5s ease, transform 0.5s ease;
+}
+
+
+/* Specefik effekt som sker när man håller musen över alternativen */
+.options:hover{
+    transform:scale(1.1);
+}
+
+
+/* Används mest i JS men visar vilket val man gjort, altså vilken knapp man klickade på */
+.activeoption{
+    background-color: rgb(3, 166, 158);
+}
+
+
+/* Styling på den div som innehåller knapparna där man kan bestämma om man vill gå framåt eller baåt bland frågorna */
+#quizflow{
+    display:flex;
+    flex-flow:row wrap;
+    padding:20px;
+    width:30%;
+    justify-content:space-between;
+}
+
+
+/* Styling på knapparna där man kan bestäma vilken fråga man ska vara på (nästa eller föregående) */
+.quizstage{
+    margin-top:20px;
+    transform:scale(1.2);
+    background-color:rgb(73, 73, 195);
+    color:white;
+    border-radius:5px;
+}
+
+
+/* Styling på diven som visar vilket resultat man fick i slutet
+Den är från början osynlig men blir sedan synlig */
+#testresult{
+    display:none;
+    background-color: rgb(130, 224, 86);
+    border:solid black 3px;
+    width:40%;
+    height:130px;
+    border-radius:20px;
+    padding:2%;
+    position:absolute;
+    left:28%;
+    top:25%;
+}
+
+
+/* Styling på titeln som visar att detta är prov resultatet */
+#resulttitle{
+    margin:5px;
+}
+
+
+/* Styling på den text som presenterar resultatet man fick */
+#result{
+    margin:5px;
+    font-size:2rem;
+}
+
+
+
+
+
+/* contact styling */
+/* Styling som sker på de sidorna som har kontakt informationen */
+/* Styling på diven som innehåller all information om kontakt informationen */
+#contactcontent{
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:space-between;
+    width:40%;
+    margin-left:30%;
+}
+
+
+/* Styling på de divarna som innehåller varsin del av kontakt informationen */
+.contactdiv{
+    display:flex;
+    flex-flow:column wrap;
+
+}
+
+
+/* Styling på texxten som finns inne i divarna som innehåller varsin del av kontakt informationen */
+.contactdiv > p{
+    margin:2px;
+}
+
+
+/* Social media styling */
+/* Styling på den sidan som innehåller alla sociala medier */
+
+/* Styling på diven som visar alla sociala medierna */
+#socialmedia{
+    display:flex;
+    justify-content:space-evenly;
+    flex-flow:row wrap;
+}

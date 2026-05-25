@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titeln till filken -->
+    <title>Quiz</title>
+    <!-- Länk till favicon och CSS-fil -->
+    <link rel="icon" href="calculator.png">
+    <link rel="stylesheet" href="styling.css">
+</head>
+
+<body id="quizbody">
+    <!-- Titel som visar vilken svårhetsgrad man testar sig på -->
+    <h1 id="mathlevel">Matte test nivå</h1>
+    <div id="mainquizcontent">
+        <div id="testprogress">
+            <!-- Progress bar som visar hur långt man kommit -->
+            <progress id="progress" value="0" max="10"></progress>
+            <!-- Titel som visar vilken fråga man är på -->
+            <h3 id="whichquestion">Fråga 1</h3>
+        </div>
+        <div id="extrafunctions">
+            <!-- Text som visar tiden man har på sig att göra provet -->
+            <p id="timer">Tid: 5:00</p>
+            <!-- Knappen som startar om quizet -->
+            <button onclick="location.reload()" id="restart">Starta om test</button>
+            <!-- Knapp där man kan avsluta provet -->
+            <button onclick="window.location.href = 'index.html'" id="quit">Avsluta test</button>
+        </div>
+        <!-- Text som visar frågan -->
+        <p id="question">Fråga</p>
+
+        <!-- Div som innehåller de olika alternativen -->
+        <div id="optiondiv">
+            <!-- Knappar som används som olika alternativ -->
+            <!-- Funktionen skickar också elementens data -->
+            <button class="options" id="option1" onclick="confirm_choice(this)">Alternativ 1</Button>
+            <button class="options" id="option2" onclick="confirm_choice(this)">Alternativ 2</Button>
+            <button class="options" id="option3" onclick="confirm_choice(this)">Alternativ 3</Button>
+        </div>
+        
+        <!-- Div som innehåller knapparna för att flytta mellan frågorna -->
+        <div id="quizflow">
+            <!-- Föregående fråga -->
+            <button class="quizstage" id="previous" onclick="previous_question()">Föregående</button>
+            <!-- Nästa fråga -->
+            <button class="quizstage" id="next" onclick="next_question()">Nästa</button>
+        </div>
+    </div>
+
+    <!-- Div som vanligtvis är osynlig men när man gör färdigt provet kommer den fram och visar resultatet man fick -->
+    <div id="testresult">
+        <h1 id="resulttitle">Prov resultat</h1>
+        <p id="result">Resultat</p>
+        <!-- Knapp för att gå till baka till starten -->
+        <button id="resultbutton" onclick="window.location.href='index.html'">Hem</button>
+        <p id="encouragement">Bra jobbat!</p>
+    </div>
+
+    <!-- Div som innehåller länkar om yttligare information gällande webbplatsen -->
+    <div id="rights">
+        <a href="mattetest.co.inc.html" class="sitelinks">Mattetest.co.inc</a>
+        <a href="termsandconditions.html" class="sitelinks">Vilkor</a>
+        <a href="yourprivatelife.html" class="sitelinks">Ditt privata liv</a>
+        <a href="contact.html" class="sitelinks">Kontakt</a>
+        <a href="socialmedia.html" class="sitelinks">Sociala medier</a>
+    </div>
+
+    <!-- Länken till js-filen -->
+    <script src="quizcode.js"></script>    
+</body>
+
+</html>
